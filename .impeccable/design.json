@@ -1,0 +1,49 @@
+{
+  "name": "InboxPilot",
+  "source": "app/globals.css",
+  "platform": "web",
+  "mode": {
+    "landing": "persuade",
+    "workspace": "operate"
+  },
+  "tokens": {
+    "colors": {
+      "background": "oklch(0.15 0.02 270)",
+      "card": "oklch(0.195 0.02 270)",
+      "foreground": "oklch(0.96 0.006 270)",
+      "brand": "oklch(0.64 0.19 275)",
+      "brandSolid": "oklch(0.55 0.21 275)",
+      "mutedForeground": "oklch(0.73 0.018 270)"
+    },
+    "fonts": {
+      "sans": "Plus Jakarta Sans Variable",
+      "mono": "JetBrains Mono Variable"
+    },
+    "motion": {
+      "ease": "cubic-bezier(0.2,0,0,1)",
+      "durations": [
+        120,
+        240,
+        400
+      ],
+      "heroLoopMs": 6000,
+      "reducedMotion": "No animation, streaming or sample delays"
+    },
+    "layout": {
+      "maxWidth": 1360,
+      "gutters": {
+        "mobile": 20,
+        "desktop": 40
+      },
+      "workspaceBreakpoint": 1100
+    },
+    "shadows": {
+      "hero": "0 6px 16px var(--shadow-color), 0 24px 64px var(--shadow-color)",
+      "workspace": "0 12px 32px var(--shadow-color), 0 24px 64px var(--shadow-color)"
+    }
+  },
+  "verification": {
+    "mechanicalDetector": "No findings",
+    "visual": "Unverified: browser access host unavailable; local Playwright driver blocked by Windows permissions."
+  }
+}

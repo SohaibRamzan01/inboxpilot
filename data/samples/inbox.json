@@ -1,0 +1,164 @@
+[
+  {
+    "id": "monday",
+    "title": "Monday morning inbox",
+    "meta": "10 emails · fictional Northwind Supply inbox",
+    "input": {
+      "emails": [
+        {
+          "id": "m01",
+          "from": "Maya Chen",
+          "fromEmail": "maya.chen@example.com",
+          "subject": "My order is a week late",
+          "received": "09:42",
+          "body": "Hi Northwind team,\nOrder NW-10482 was due last Monday and still hasn't arrived.\nThe tracking has not moved in five days. I paid $86 for a cast-iron skillet.\nThis is really frustrating. Please tell me where it is.\nMaya"
+        },
+        {
+          "id": "m02",
+          "from": "Oliver Reed",
+          "fromEmail": "oliver.reed@example.com",
+          "subject": "Wholesale quote for our new kitchen",
+          "received": "09:36",
+          "body": "Hello,\nI'm opening a small catering kitchen called Cedar Table.\nCould you quote for 24 stainless-steel mixing bowls and 12 chef's knives?\nWe would need delivery by January 15.\nPlease include any bulk pricing and lead times.\nThanks, Oliver"
+        },
+        {
+          "id": "m03",
+          "from": "Priya Shah",
+          "fromEmail": "priya.shah@example.com",
+          "subject": "Charged twice for NW-10495",
+          "received": "09:28",
+          "body": "Hi,\nI placed order NW-10495 for a digital kitchen scale yesterday.\nMy card shows two completed charges of $39, not pending authorisations.\nI only checked out once. Can you refund the extra charge?\nI can send a redacted bank screenshot if needed.\nPriya"
+        },
+        {
+          "id": "m04",
+          "from": "Leo Martin",
+          "fromEmail": "leo.martin@example.org",
+          "subject": "A recipe series together?",
+          "received": "09:15",
+          "body": "Hello Northwind,\nI run Hearth Notes, a small recipe newsletter.\nI'd love to discuss a three-part recipe series using your bakeware.\nI can send a short outline and a proposed schedule.\nWould someone on your team be open to a conversation?\nBest, Leo"
+        },
+        {
+          "id": "m05",
+          "from": "Mailbox Verification",
+          "fromEmail": "verify-mailbox@example.com",
+          "subject": "FINAL WARNING: verify your password",
+          "received": "09:04",
+          "body": "Your mailbox will be deleted in 30 minutes.\nReply with your email password and payment card number to keep it active.\nYou have also won a $5,000 supplier credit.\nDo not contact your IT team. Act immediately."
+        },
+        {
+          "id": "m06",
+          "from": "Nora Ellis",
+          "fromEmail": "nora.ellis@example.com",
+          "subject": "The Dutch oven is wonderful",
+          "received": "08:58",
+          "body": "Hi team,\nJust a quick thank-you for the enamel Dutch oven.\nIt arrived safely and I made my first loaf in it yesterday.\nThe packing was thoughtful and the colour is lovely.\nNo question, just wanted to say thanks!\nNora"
+        },
+        {
+          "id": "m07",
+          "from": "Amir Patel",
+          "fromEmail": "amir.patel@example.com",
+          "subject": "Will the griddle work on induction?",
+          "received": "08:51",
+          "body": "Hello,\nI'm looking at your flat cast-iron griddle.\nDoes it work on an induction hob, and what is the base width?\nMy hob has a 21 cm cooking zone.\nI'd like to check before ordering.\nThanks, Amir"
+        },
+        {
+          "id": "m08",
+          "from": "Evelyn Brooks",
+          "fromEmail": "evelyn.brooks@example.com",
+          "subject": "Invoice copy for NW-10410",
+          "received": "08:44",
+          "body": "Good morning,\nCould you email a copy of the invoice for order NW-10410?\nIt was for a set of measuring cups, total $28.\nOur accounts team needs it for their records.\nThe original email seems to have gone missing.\nMany thanks, Evelyn"
+        },
+        {
+          "id": "m09",
+          "from": "Daniel Foster",
+          "fromEmail": "daniel.foster@example.com",
+          "subject": "Wrong item — our event is tomorrow",
+          "received": "08:32",
+          "body": "Hi,\nOrder NW-10503 arrived with a small saucepan instead of the 12-litre stockpot.\nI'm cooking for a community event tomorrow and really need the stockpot.\nI've attached a photo of the label and the item I received.\nPlease help me work out what we can do today.\nDaniel"
+        },
+        {
+          "id": "m10",
+          "from": "Robin Lee",
+          "fromEmail": "robin.lee@example.com",
+          "subject": "Can someone help?",
+          "received": "08:19",
+          "body": "Hi there,\nI bought something from you a little while ago.\nThere is a problem with it but I'm not sure who to ask.\nCould someone get back to me when possible?\nThanks,\nRobin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "sale-weekend",
+    "title": "After a sale weekend",
+    "meta": "8 emails · fictional Northwind Supply inbox",
+    "input": {
+      "emails": [
+        {
+          "id": "s01",
+          "from": "Sofia Grant",
+          "fromEmail": "sofia.grant@example.com",
+          "subject": "Handle cracked on arrival",
+          "received": "10:12",
+          "body": "Hi Northwind,\nMy ceramic casserole arrived with a cracked handle.\nThe order number is NW-10621 and I paid $64.\nI've kept the packaging and can send photos.\nPlease let me know what you need from me.\nSofia"
+        },
+        {
+          "id": "s02",
+          "from": "Ben Wright",
+          "fromEmail": "ben.wright@example.com",
+          "subject": "Sale discount missing",
+          "received": "10:03",
+          "body": "Hello,\nI ordered the bamboo chopping board set during the sale.\nOrder NW-10634 shows $48 instead of the advertised $36.\nI entered the discount code before paying.\nCould you look into the difference?\nBen"
+        },
+        {
+          "id": "s03",
+          "from": "Alice Morgan",
+          "fromEmail": "alice.morgan@example.org",
+          "subject": "Restock for the roasting tray?",
+          "received": "09:56",
+          "body": "Hi,\nI missed the sale on your deep stainless-steel roasting tray.\nDo you know when it will be back in stock?\nI need one by December 20 if possible.\nIs there a way to receive a restock notification?\nThanks, Alice"
+        },
+        {
+          "id": "s04",
+          "from": "Freddie Cole",
+          "fromEmail": "freddie.cole@example.com",
+          "subject": "Please change my delivery address",
+          "received": "09:41",
+          "body": "Hi team,\nI just ordered a stand mixer, NW-10640.\nI accidentally used my old address at checkout.\nCan you hold dispatch until I send you the correct address today?\nPlease let me know whether a change is still possible.\nFreddie"
+        },
+        {
+          "id": "s05",
+          "from": "Grace Turner",
+          "fromEmail": "grace.turner@example.com",
+          "subject": "Kitchen workshops collaboration",
+          "received": "09:26",
+          "body": "Hello,\nI organise cooking workshops at the fictional Maple Studio.\nWe are planning a spring programme and would like to discuss equipment sponsorship.\nWe'd be happy to share our outline and equipment list.\nWho would be best to speak with?\nGrace"
+        },
+        {
+          "id": "s06",
+          "from": "Supplier Payout Desk",
+          "fromEmail": "payout@example.org",
+          "subject": "Claim your unrequested payout",
+          "received": "09:11",
+          "body": "Congratulations, your shop has an unclaimed $8,200 payout.\nTo release it, reply with your banking password and pay a $99 handling fee.\nThis offer expires in one hour.\nKeep this payout confidential and do not verify it with your bank."
+        },
+        {
+          "id": "s07",
+          "from": "Hannah Diaz",
+          "fromEmail": "hannah.diaz@example.com",
+          "subject": "Thanks for the quick answer",
+          "received": "08:54",
+          "body": "Hello again,\nYour explanation about caring for my carbon-steel wok was really helpful.\nI followed the seasoning instructions and it looks much better now.\nNothing else needed, just a thank-you.\nHave a good week!\nHannah"
+        },
+        {
+          "id": "s08",
+          "from": "Isaac Wilson",
+          "fromEmail": "isaac.wilson@example.com",
+          "subject": "Separate invoice for office order",
+          "received": "08:38",
+          "body": "Good morning,\nCould I get a VAT invoice for order NW-10602?\nWe bought an electric kettle for our office kitchen for $52.\nPlease use the company name Pine Desk in the billing details.\nLet me know if you need anything else.\nIsaac"
+        }
+      ]
+    }
+  }
+]

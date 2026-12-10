@@ -1,0 +1,364 @@
+{
+  "monday": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "Illustrative placeholder",
+    "steps": [
+      {
+        "id": "received",
+        "label": "Received 10 emails",
+        "ms": 12
+      },
+      {
+        "id": "classify",
+        "label": "Read & classify",
+        "ms": 1610
+      },
+      {
+        "id": "facts",
+        "label": "Extract facts",
+        "ms": 12
+      },
+      {
+        "id": "draft",
+        "label": "Draft replies",
+        "ms": 4
+      },
+      {
+        "id": "route",
+        "label": "Route",
+        "ms": 2
+      }
+    ],
+    "totalMs": 1640,
+    "output": {
+      "emails": [
+        {
+          "id": "m01",
+          "category": "support",
+          "urgency": 4,
+          "urgencyReason": "Delivery is a week overdue and tracking has stalled.",
+          "summary": "Maya wants an update on overdue order NW-10482 for a cast-iron skillet.",
+          "sentiment": "negative",
+          "keyFacts": {
+            "orderNumber": "NW-10482",
+            "amount": "$86",
+            "deadline": null,
+            "product": "cast-iron skillet"
+          },
+          "reply": "Hi Maya,\n\nI'm sorry your skillet is overdue and that the tracking hasn't moved. Thank you for sharing order NW-10482. Could you confirm your delivery postcode so we can review the order and tracking details?\n\nNorthwind Supply Support",
+          "route": "#support-urgent"
+        },
+        {
+          "id": "m02",
+          "category": "sales",
+          "urgency": 3,
+          "urgencyReason": "A wholesale prospect needs pricing and a delivery timeline.",
+          "summary": "Oliver requests a bulk quote for mixing bowls and chef's knives for delivery by January 15.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": "January 15",
+            "product": "24 stainless-steel mixing bowls; 12 chef's knives"
+          },
+          "reply": "Hi Oliver,\n\nThank you for considering Northwind Supply for Cedar Table. We'd be happy to review your request for 24 mixing bowls and 12 chef's knives for January 15. Could you share the delivery postcode and any preferred sizes so we can prepare a suitable quote?\n\nNorthwind Supply Support",
+          "route": "#sales"
+        },
+        {
+          "id": "m03",
+          "category": "billing",
+          "urgency": 3,
+          "urgencyReason": "A duplicate payment needs billing review.",
+          "summary": "Priya requests a refund of a duplicate $39 charge for order NW-10495.",
+          "sentiment": "negative",
+          "keyFacts": {
+            "orderNumber": "NW-10495",
+            "amount": "$39",
+            "deadline": null,
+            "product": "digital kitchen scale"
+          },
+          "reply": "Hi Priya,\n\nI'm sorry about the duplicate charge. Thank you for the details for NW-10495. Please send a redacted screenshot showing the two $39 charges, with any sensitive card information hidden, so our billing team can review this.\n\nNorthwind Supply Support",
+          "route": "billing@"
+        },
+        {
+          "id": "m04",
+          "category": "partnership",
+          "urgency": 2,
+          "urgencyReason": "An exploratory collaboration has no immediate deadline.",
+          "summary": "Leo proposes a three-part recipe newsletter collaboration featuring Northwind bakeware.",
+          "sentiment": "positive",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": null,
+            "product": "bakeware"
+          },
+          "reply": "Hi Leo,\n\nThanks for thinking of Northwind Supply for your recipe series. Please send your outline and proposed schedule so the right person on our team can review the idea.\n\nNorthwind Supply Support",
+          "route": "founder"
+        },
+        {
+          "id": "m05",
+          "category": "spam",
+          "urgency": 1,
+          "urgencyReason": "Requests passwords and payment details with a phishing threat.",
+          "summary": "A phishing message requests credentials and card details under a false mailbox-deletion threat.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": "$5,000",
+            "deadline": "30 minutes",
+            "product": null
+          },
+          "reply": null,
+          "route": "archive"
+        },
+        {
+          "id": "m06",
+          "category": "support",
+          "urgency": 1,
+          "urgencyReason": "A thank-you needs no investigation or urgent action.",
+          "summary": "Nora shares positive feedback about her new enamel Dutch oven.",
+          "sentiment": "positive",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": null,
+            "product": "enamel Dutch oven"
+          },
+          "reply": "Hi Nora,\n\nThank you for the lovely note. We're so pleased you're enjoying your Dutch oven and that your first loaf was a success. Happy baking!\n\nNorthwind Supply Support",
+          "route": "#support"
+        },
+        {
+          "id": "m07",
+          "category": "sales",
+          "urgency": 3,
+          "urgencyReason": "A pre-purchase compatibility question needs product details.",
+          "summary": "Amir asks whether the cast-iron griddle fits and works with a 21 cm induction zone.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": null,
+            "product": "flat cast-iron griddle"
+          },
+          "reply": "Hi Amir,\n\nThanks for checking before ordering. Could you send the link or product code for the griddle you're considering? That will help us check the base width and induction compatibility for your 21 cm zone.\n\nNorthwind Supply Support",
+          "route": "#sales"
+        },
+        {
+          "id": "m08",
+          "category": "billing",
+          "urgency": 2,
+          "urgencyReason": "A routine invoice request has no stated deadline.",
+          "summary": "Evelyn needs an invoice copy for the $28 measuring-cup order NW-10410.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": "NW-10410",
+            "amount": "$28",
+            "deadline": null,
+            "product": "measuring cups"
+          },
+          "reply": "Hi Evelyn,\n\nThanks for getting in touch. Could you confirm the email address used for order NW-10410 so our billing team can locate the invoice for your measuring cups?\n\nNorthwind Supply Support",
+          "route": "billing@"
+        },
+        {
+          "id": "m09",
+          "category": "support",
+          "urgency": 5,
+          "urgencyReason": "The wrong item affects an event tomorrow and needs attention today.",
+          "summary": "Daniel received a saucepan instead of a 12-litre stockpot in order NW-10503 and needs help before tomorrow's event.",
+          "sentiment": "negative",
+          "keyFacts": {
+            "orderNumber": "NW-10503",
+            "amount": null,
+            "deadline": "tomorrow",
+            "product": "12-litre stockpot"
+          },
+          "reply": "Hi Daniel,\n\nI'm sorry the wrong item arrived, especially with your event tomorrow. Thank you for sending the photo and order NW-10503. Could you confirm your delivery postcode so we can urgently review the available options with you today?\n\nNorthwind Supply Support",
+          "route": "#support-urgent"
+        },
+        {
+          "id": "m10",
+          "category": "support",
+          "urgency": 2,
+          "urgencyReason": "The issue is unspecified with no urgent impact described.",
+          "summary": "Robin asks for help with an unspecified past purchase.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": null,
+            "product": null
+          },
+          "reply": "Hi Robin,\n\nOf course, we'd be happy to help. Could you tell us what you purchased, what the problem is, and your order number if you have it? That will help us point you in the right direction.\n\nNorthwind Supply Support",
+          "route": "#support"
+        }
+      ]
+    }
+  },
+  "sale-weekend": {
+    "mode": "sample",
+    "recorded": "placeholder",
+    "model": "Illustrative placeholder",
+    "steps": [
+      {
+        "id": "received",
+        "label": "Received 8 emails",
+        "ms": 12
+      },
+      {
+        "id": "classify",
+        "label": "Read & classify",
+        "ms": 1610
+      },
+      {
+        "id": "facts",
+        "label": "Extract facts",
+        "ms": 12
+      },
+      {
+        "id": "draft",
+        "label": "Draft replies",
+        "ms": 4
+      },
+      {
+        "id": "route",
+        "label": "Route",
+        "ms": 2
+      }
+    ],
+    "totalMs": 1640,
+    "output": {
+      "emails": [
+        {
+          "id": "s01",
+          "category": "support",
+          "urgency": 4,
+          "urgencyReason": "An item arrived damaged and cannot be used safely.",
+          "summary": "Sofia reports a cracked handle on the $64 ceramic casserole in order NW-10621.",
+          "sentiment": "negative",
+          "keyFacts": {
+            "orderNumber": "NW-10621",
+            "amount": "$64",
+            "deadline": null,
+            "product": "ceramic casserole"
+          },
+          "reply": "Hi Sofia,\n\nI'm sorry your casserole arrived damaged. Please don't use it with the cracked handle. Could you send photos of the damage and packaging for NW-10621 so we can review the next steps?\n\nNorthwind Supply Support",
+          "route": "#support-urgent"
+        },
+        {
+          "id": "s02",
+          "category": "billing",
+          "urgency": 3,
+          "urgencyReason": "A disputed sale price needs payment review.",
+          "summary": "Ben disputes a $48 charge against an advertised $36 for order NW-10634.",
+          "sentiment": "negative",
+          "keyFacts": {
+            "orderNumber": "NW-10634",
+            "amount": "$48 charged; $36 advertised",
+            "deadline": null,
+            "product": "bamboo chopping board set"
+          },
+          "reply": "Hi Ben,\n\nThanks for flagging the price difference for NW-10634. Could you share the discount code you used and a screenshot of the offer? Our billing team can then review the charge.\n\nNorthwind Supply Support",
+          "route": "billing@"
+        },
+        {
+          "id": "s03",
+          "category": "sales",
+          "urgency": 3,
+          "urgencyReason": "A potential buyer needs restock information before December 20.",
+          "summary": "Alice asks about restocking and notifications for the deep roasting tray before December 20.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": "December 20",
+            "product": "deep stainless-steel roasting tray"
+          },
+          "reply": "Hi Alice,\n\nThanks for your interest in the deep roasting tray. Could you send the product link so we can check its restock information and whether notifications are available? We've noted that you're hoping to have it by December 20.\n\nNorthwind Supply Support",
+          "route": "#sales"
+        },
+        {
+          "id": "s04",
+          "category": "support",
+          "urgency": 4,
+          "urgencyReason": "An address error needs review before dispatch.",
+          "summary": "Freddie asks to hold dispatch of stand mixer order NW-10640 while correcting the address today.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": "NW-10640",
+            "amount": null,
+            "deadline": "today",
+            "product": "stand mixer"
+          },
+          "reply": "Hi Freddie,\n\nThanks for letting us know about NW-10640. Please send the correct delivery address so we can check whether an update or dispatch hold is still possible. We can't confirm a change until the order status has been reviewed.\n\nNorthwind Supply Support",
+          "route": "#support-urgent"
+        },
+        {
+          "id": "s05",
+          "category": "partnership",
+          "urgency": 2,
+          "urgencyReason": "An early-stage sponsorship inquiry has no immediate deadline.",
+          "summary": "Grace wants to discuss equipment sponsorship for Maple Studio's spring cooking workshops.",
+          "sentiment": "positive",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": null,
+            "product": null
+          },
+          "reply": "Hi Grace,\n\nThanks for thinking of Northwind Supply. Please send your programme outline and equipment list so the appropriate person can review the sponsorship proposal.\n\nNorthwind Supply Support",
+          "route": "founder"
+        },
+        {
+          "id": "s06",
+          "category": "spam",
+          "urgency": 1,
+          "urgencyReason": "An unsolicited payout asks for a password and advance fee.",
+          "summary": "A scam promises an $8,200 payout in exchange for credentials and a $99 fee.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": "$8,200 payout; $99 fee",
+            "deadline": "one hour",
+            "product": null
+          },
+          "reply": null,
+          "route": "archive"
+        },
+        {
+          "id": "s07",
+          "category": "support",
+          "urgency": 1,
+          "urgencyReason": "A positive follow-up explicitly needs no further help.",
+          "summary": "Hannah thanks the team for helpful carbon-steel wok care advice.",
+          "sentiment": "positive",
+          "keyFacts": {
+            "orderNumber": null,
+            "amount": null,
+            "deadline": null,
+            "product": "carbon-steel wok"
+          },
+          "reply": "Hi Hannah,\n\nYou're very welcome! We're glad the seasoning advice helped and your wok is looking better. Enjoy cooking with it.\n\nNorthwind Supply Support",
+          "route": "#support"
+        },
+        {
+          "id": "s08",
+          "category": "billing",
+          "urgency": 2,
+          "urgencyReason": "A routine billing document needs the requested company details.",
+          "summary": "Isaac requests a VAT invoice for $52 kettle order NW-10602 under Pine Desk.",
+          "sentiment": "neutral",
+          "keyFacts": {
+            "orderNumber": "NW-10602",
+            "amount": "$52",
+            "deadline": null,
+            "product": "electric kettle"
+          },
+          "reply": "Hi Isaac,\n\nThanks for your request for NW-10602. We've noted Pine Desk as the company name. Could you share the full billing address and any required tax details so our billing team can review the invoice request?\n\nNorthwind Supply Support",
+          "route": "billing@"
+        }
+      ]
+    }
+  }
+}
