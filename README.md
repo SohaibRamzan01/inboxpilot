@@ -4,7 +4,7 @@
 
 InboxPilot turns a batch of emails into a prioritised inbox with categories, urgency reasons, summaries, extracted facts, suggested routes, and friendly reply drafts. Built for e-commerce shops, agencies, and teams sharing a support or sales inbox.
 
-[Live demo](https://inboxpilot.vercel.app) · [Source](https://github.com/SohaibRamzan01/inboxpilot)
+[Live demo](https://inboxpilot-sohaib.vercel.app) · [Source](https://github.com/SohaibRamzan01/inboxpilot)
 
 ## Try it
 
